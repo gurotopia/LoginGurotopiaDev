@@ -1,0 +1,10 @@
+# Local environment (use .env.example as a template)
+.env
+
+# Build output
+/bin/
+/guro-login
+/guro-login.exe
+*.test
+*.out
+coverage.txt
