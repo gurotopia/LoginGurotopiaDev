@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gurotopia/GuroLogin/releases"><img src="https://img.shields.io/github/v/release/Gurotopia/GuroLogin?style=flat-square&label=release" alt="Release"></a>
+  <a href="https://github.com/Gurotopia/LoginGurotopiaDev/releases"><img src="https://img.shields.io/github/v/release/Gurotopia/LoginGurotopiaDev?style=flat-square&label=release" alt="Release"></a>
   <a href="VERSION"><img src="https://img.shields.io/badge/version-0.2.1-blue?style=flat-square" alt="Version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
 </p>
@@ -26,7 +26,7 @@ table.
 ### 1. Download and extract
 
 Download the archive for your platform from the
-[Releases](https://github.com/Gurotopia/GuroLogin/releases) page:
+[Releases](https://github.com/Gurotopia/LoginGurotopiaDev/releases) page:
 
 | Platform | Archive |
 | --- | --- |
